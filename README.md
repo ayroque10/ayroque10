@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Ayroque
 
-<!--
-**ayroque10/ayroque10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · Open Source Contributor · Financial Markets Researcher**
 
-Here are some ideas to get you started:
+I build battle-tested solutions to hard problems — and I like to understand them from the inside out.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I'm a software engineer who develops and contributes to open source repositories. My approach to problem-solving is hands-on: I tinker, break things, and rebuild them until the solution is solid.
+
+- I contribute to and maintain open source projects
+- I build battle-tested solutions for any kind of problem
+- I research and trade in the financial markets
+- I solve problems by tinkering — curiosity is my main tool
+
+## Languages
+
+| Language | Focus |
+|----------|-------|
+| **Go** | Backend services, tooling, concurrency |
+| **Rust** | Systems programming, performance, safety |
+| **TypeScript** | Web applications, tooling, types |
+
+## Research & Trading
+
+Beyond software, I research and trade in the financial markets. I enjoy applying an engineer's mindset to market data — building models, testing hypotheses, and iterating on strategies the same way I iterate on code.
+
+## Contact
+
+- **Email:** [ayroque10@gmail.com](mailto:ayroque10@gmail.com)
+
+## Researcher
+
+<p align="center">
+  <img src="./assets/researcher.svg" alt="A researcher at a desk studying data" width="480" />
+</p>
