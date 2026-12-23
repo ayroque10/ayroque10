@@ -32,5 +32,5 @@ Beyond software, I research and trade in the financial markets. I enjoy applying
 ## Researcher
 
 <p align="center">
-  <img src="./assets/researcher.svg" alt="A researcher at a desk studying data" width="480" />
+  <img src="./assets/researcher-at-night.svg" alt="A researcher at a desk studying data" width="480" />
 </p>
